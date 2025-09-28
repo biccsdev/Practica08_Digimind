@@ -12,9 +12,10 @@
     <string name="wdy">Wednesday</string>
     <string name="trd">Thursday</string>
     <string name="fdy">Friday</string>
-    <string name="sty">Satrurday</string>
+    <string name="sty">Saturday</string>
     <string name="sdy">Sunday</string>
     <string name="awt">At what time</string>
     <string name="st">Set time</string>
+    <string name="done">Done</string>
 
 </resources>
