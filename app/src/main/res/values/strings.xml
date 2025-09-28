@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Digimind_OlguinAmos</string>
+    <string name="title_home">My Board</string>
+    <string name="title_dashboard">New Reminder</string>
+    <string name="title_notifications">Notifications</string>
+
+    <string name="wdywtrmtd">What do you want to remember to do</string>
+    <string name="tmp">Take my pill</string>
+    <string name="wdywti">When do you want to it</string>
+    <string name="mdy">Monday</string>
+    <string name="tdy">Tuesday</string>
+    <string name="wdy">Wednesday</string>
+    <string name="trd">Thursday</string>
+    <string name="fdy">Friday</string>
+    <string name="sty">Satrurday</string>
+    <string name="sdy">Sunday</string>
+    <string name="awt">At what time</string>
+    <string name="st">Set time</string>
+
+</resources>
